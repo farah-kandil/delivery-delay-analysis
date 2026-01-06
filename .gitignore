@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+.ipynb_checkpoints/
+
+data/*.parquet
+data/*.duckdb
+
+src/analysis.py
+src/load_data.py
+
+notebooks/test.ipynb
